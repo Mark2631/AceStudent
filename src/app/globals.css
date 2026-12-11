@@ -283,6 +283,19 @@ button:focus-visible, input:focus-visible, textarea:focus-visible { outline-colo
 .community-banner-icon, .community-icon, .aside-icon, .stat-sage, .stat-amber, .workspace-icon, .verified-badge, .workspace-count { background: #eaf1ff; color: #155eef; }
 .saved-filter-active { color: #155eef; }
 .profile-mini { border-top-color: #dce5f3; }
+.filter-tabs { gap: 2px; padding: 3px; border: 1px solid #dce5f3; border-radius: 999px; background: #fff; }
+.filter-tabs button { min-height: 30px; padding: 0 13px; border-radius: 999px; color: #102744; transition: background .18s ease, color .18s ease; }
+.filter-tabs button:hover { background: #eaf1ff; color: #155eef; }
+.filter-tabs .filter-active, .filter-tabs .filter-active:hover { border-color: #155eef; background: #155eef; color: #fff; box-shadow: 0 1px 3px rgba(16,39,68,.16); }
+.guidance-tabs { gap: 10px; border-bottom-color: #dce5f3; }
+.guidance-tabs button { padding: 0 10px; border-radius: 7px 7px 0 0; color: #62728c; }
+.guidance-tabs .guidance-tab-active { color: #155eef; }
+.guidance-tabs .guidance-tab-active:after { background: #155eef; }
+.guidance-tabs span { background: #eaf1ff; color: #155eef; }
+@media (max-width: 480px) {
+  .explore-toolbar, .library-toolbar, .community-controls { align-items: flex-start; flex-wrap: wrap; }
+  .explore-toolbar .filter-tabs, .library-toolbar .filter-tabs, .community-controls .filter-tabs { flex: 1 1 100%; flex-wrap: wrap; overflow: visible; }
+}
 
 .course-progress-line i { background: #718fff !important; }
 .avatar, .avatar-rose, .avatar-blue, .avatar-gold, .avatar-green { color: #e3eaff; background: #344a83; }
